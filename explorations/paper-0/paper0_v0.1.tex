@@ -1,0 +1,138 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\title{Discrete Space Fermions and the Emergence of Spacetime, Matter and Fields}
+\author{Zeta Cheng}
+\date{Preliminary manuscript -- Version 0.1}
+\begin{document}
+\maketitle
+\begin{abstract}
+We propose a pre-geometric quantum framework in which space is a discrete network, matter and radiation are collective excitations, and propagation is local quantum-state transfer. A candidate unitary model reproduces relativistic dispersion and phase-based proper time in the long-wavelength limit. Spatial creation through a Sea--Interface transition provides a conditional cosmological expansion mapping. This exploratory manuscript proposes a common foundation for Papers 1--5, not a completed unified theory.
+\end{abstract}
+\section{Introduction}
+We investigate whether space, time, matter and fields emerge from a common quantum system rather than exist as independent fundamental entities. Physical propagation is hypothesized to be state transfer between discrete spatial constituents.
+\section{Fundamental ontology}
+Distinguish $\varnothing$ (no activated spatial constituent), $0$ (vacuum occupation), and $1$ (matter occupation). Thus $\varnothing\ne0$. The binary variable is only a minimal occupation model.
+At elementary stage $n$, let $G_n=(V_n,E_n)$ describe activated constituents and permitted interactions. Physical distance is reconstructed from connectivity and effective edge geometry, not an external embedding.
+A candidate local state space is
+\[
+\mathcal H_i=\mathcal H_i^{\rm occ}\otimes\mathcal H_i^{\rm int}.
+\]
+Internal degrees of freedom represent the proposed imaginary directions, not additional macroscopic coordinates. Their geometry and the fermionic operator algebra remain to be derived.
+\section{Quantum state transfer}
+On a fixed network, let
+\[
+|\Psi_{n+1}\rangle=\mathcal U|\Psi_n\rangle,\qquad
+\mathcal U^\dagger\mathcal U=I.
+\]
+A local excitation may transfer as $|1_i,0_j\rangle\to|0_i,1_j\rangle$. Transfer does not require cloning or persistent microscopic identity. Energy conservation requires a separate conserved generator or symmetry.
+\section{Emergence of relativistic kinematics}
+Consider a one-dimensional candidate quantum walk,
+\[
+U(k)=e^{-ika\sigma_z}e^{-i\theta\sigma_x},
+\]
+where $a$ is spacing, $\delta t$ is the update interval, and $\theta$ is internal mixing. Both factors are unitary. Since $\det U=1$, eigenvalues are $e^{\mp i\Omega}$ and the trace gives
+\[
+\boxed{\cos\Omega=\cos(ka)\cos\theta},\qquad \Omega=\omega\delta t.
+\]
+Near the origin, $\Omega^2\simeq(ka)^2+\theta^2$. Define $c=a/\delta t$, $p=\hbar k$, $E=\hbar\omega$, and $mc^2=\hbar\theta/\delta t$ for nonnegative $\theta$. Then
+\[
+E^2\simeq p^2c^2+m^2c^4.
+\]
+The first-order effective Hamiltonian is $H_{\rm eff}\simeq cp\sigma_z+mc^2\sigma_x$, giving
+\[
+i\hbar\partial_t\psi=(-i\hbar c\sigma_z\partial_x+mc^2\sigma_x)\psi.
+\]
+This is a Dirac-type continuum limit, not a derivation from the original fermion action.
+\section{Proper time and internal evolution}
+On the positive-energy continuum branch,
+\[
+v=\partial_p E=pc^2/E,\qquad
+\sqrt{1-v^2/c^2}=mc^2/E.
+\]
+Along the group trajectory $dx=vdt$,
+\[
+d\phi=\frac{pdx-Edt}{\hbar}=-\frac{m^2c^4}{\hbar E}dt.
+\]
+For $m>0$, define
+\[
+\boxed{d\tau_\phi=-\frac{\hbar}{mc^2}d\phi
+=dt\sqrt{1-v^2/c^2}}.
+\]
+This phase-based parameter agrees with relativistic proper time in the continuum limit. Universal composite-clock behavior remains unproved.
+\section{Light as a massless transfer mode}
+For $\theta=0$, $U(k)=e^{-ika\sigma_z}$ and $\omega_\pm=\pm ck$ on the appropriate quasienergy branches. Thus $|v_g|=c$ and $d\phi=0$ along the corresponding trajectory. The effective null interval $ds^2=c^2dt^2-dx^2=0$ does not imply absence of coordinate-time propagation. Electromagnetic radiation is hypothesized to be successive local field excitations. The walk mode is not yet a photon: Maxwell dynamics, gauge invariance and two transverse polarizations must be recovered.
+\section{Lorentz symmetry}
+Time dilation alone cannot explain invariant light speed. The target transformations are
+\[
+dx'=\gamma(dx-vdt),\quad dt'=\gamma(dt-vdx/c^2),
+\quad \gamma=(1-v^2/c^2)^{-1/2}.
+\]
+For $dx=c dt$, $dx'/dt'=c$. These transformations are not derived from the network. A regular lattice generally introduces preferred directions and a microscopic frame; dispersion alone does not establish Lorentz symmetry.
+\section{Internal geometry and gauge fields}
+Introduce candidate links $U_{ij}\in U(1)$ with $\psi_i\to e^{i\alpha_i}\psi_i$ and $U_{ij}\to e^{i\alpha_i}U_{ij}e^{-i\alpha_j}$. The plaquette product $U_\square=U_{ij}U_{jk}U_{kl}U_{li}$ is gauge invariant. A candidate action is
+\[
+S_{\rm gauge}=\beta\sum_\square(1-\operatorname{Re}U_\square).
+\]
+On a suitable spacetime lattice the continuum expansion can recover electromagnetic curvature. The links are introduced, not derived from Paper 3's vector channels.
+\section{Emergent gravity}
+A candidate metric is $g_{\mu\nu}^{\rm eff}=\mathcal F_{\mu\nu}[G,\Psi]$. The target action, with $x^0=ct$, is
+\[
+S_{\rm grav}=\frac{c^3}{16\pi G}\int d^4x\sqrt{-g}(R-2\Lambda)+S_{\rm matter}.
+\]
+Paper 2 investigates induced geometry and spin-2 dynamics. Recovery of its derivations, universal matter coupling and the equivalence principle remains necessary.
+\section{Spatial creation and cosmic expansion}
+Provisionally identify Sea with a pre-geometric configuration and Interface with activated spatial degrees of freedom:
+\[
+\mathrm{Sea}\rightleftarrows\mathrm{Interface}.
+\]
+This interpretation must be tested against Paper 4. For a comoving region, assume constant effective volume $v_0$ per constituent, $V=v_0N$, and homogeneous isotropic coarse graining $V\propto A^3$. Then
+\[
+H=\dot A/A=\dot N/(3N).
+\]
+If $\dot N=\Gamma N$ with constant $\Gamma$, then $N=N_0e^{\Gamma t}$ and $A=A_0e^{\Gamma t/3}$. This is a conditional kinematic mapping, not a derivation of Friedmann dynamics or dark energy.
+A growing network changes active degrees of freedom. An enlarged Hilbert space containing inactive and active configurations is a candidate construction; unitarity, locality and energy balance remain open.
+\section{Topological matter and dark matter}
+Stable excitations may carry conserved topological quantities, schematically $Q_{\rm top}[\Psi_{n+1}]=Q_{\rm top}[\Psi_n]$. Paper 5 investigates CP$^1$, Hopf structures, Skyrme terms and topological quantization. Paper 1 investigates galaxy phenomenology. No dark-matter candidate or galaxy fit is established here.
+\section{Leading discrete corrections}
+Taylor expansion of the exact dispersion yields
+\[
+\Omega^2=(ka)^2+\theta^2-\tfrac13(ka)^2\theta^2
++O((|ka|+|\theta|)^6).
+\]
+Consequently,
+\[
+E^2=p^2c^2+m^2c^4-\frac{m^2c^4}{3}
+\left(\frac{pa}{\hbar}\right)^2+\cdots.
+\]
+These corrections are specific to the candidate one-dimensional operator. Three-dimensional anisotropy, additional modes and observational constraints remain to be examined.
+\section{Cross-paper research programme}
+\begin{center}
+\begin{tabular}{lp{.7\linewidth}}
+\toprule
+Paper & Required connection \\
+\midrule
+1 & Stable excitations and galaxy phenomenology \\
+2 & Relational metric, spin-2 dynamics and universal coupling \\
+3 & Emergent gauge symmetry and photon modes \\
+4 & Spatial activation, growth and effective stress-energy \\
+5 & Stable matter and topological conservation \\
+\bottomrule
+\end{tabular}
+\end{center}
+Scientific records remain authoritative in their owning repositories.
+\section{Mathematical status and open problems}
+The candidate model establishes exact unitary dispersion, leading Dirac dynamics, a continuum phase-based proper-time relation, massless propagation and leading dispersion corrections. Spatial growth gives a conditional expansion mapping.
+\begin{enumerate}
+\item Derive the transfer operator from the original lattice fermion action.
+\item Construct a consistent three-dimensional microscopic model.
+\item Recover operational Lorentz symmetry and universal clocks.
+\item Derive Maxwell dynamics and physical gauge degrees of freedom.
+\item Recover gravity and the equivalence principle.
+\item Establish quantum-consistent spatial creation and energy conservation.
+\item Recover topological and dark-matter sectors.
+\end{enumerate}
+\section{Conclusion}
+The proposed framework provides a starting point for a shared microscopic foundation. A unified action and independently verified cross-paper limits remain necessary.
+\paragraph{Draft status.} This is an exploratory manuscript, not an accepted scientific result. The complete original actions of Papers 1--5 have not been reconciled with the new assumptions. Literature and originality review are pending; no priority is claimed for quantum walks, lattice gauge theory or induced gravity.
+\end{document}
